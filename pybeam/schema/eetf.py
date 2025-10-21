@@ -84,7 +84,7 @@ class MapAdapter(Adapter):
 def BigInteger(length_field):
 	def decode_big(obj, _ctx):
 		(_length, isNegative, value) = obj
-		ret = sum([d << i*8 for (d, i) in zip(value, range(0, len(value)))])
+		ret = sum([d << 8 for (d, i) in zip(value, range(0, len(value)))])
 		if isNegative:
 			return -ret
 		return ret
