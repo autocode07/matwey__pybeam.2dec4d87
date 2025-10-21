@@ -107,24 +107,6 @@ def BigInteger(length_field):
 		decoder=decode_big)
 
 def tag(obj):
-	mapping = {
-		AtomCacheReference : 82,
-		int : 98,
-		float : 70,
-		text_type : 118, # unicode in Python 2 and str in Python 3
-		Reference : 114,
-		Port : 102,
-		Pid : 103,
-		tuple : 105,
-		etString : 107,
-		list : 108,
-		Binary : 109,
-		long : 111,
-		Fun : 112,
-		MFA : 113,
-		map : 116,
-		BitBinary : 77,
-	}
 	if obj == []:
 		return 106
 	return mapping[obj.__class__]
